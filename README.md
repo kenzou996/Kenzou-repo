@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./banner.png" alt="Profile Banner" width="85%" />
-</p>
 
 <p align="center"><b>On a journey to build meaningful projects and grow every day...</b></p>
 
