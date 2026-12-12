@@ -2,15 +2,17 @@
 <h3 align="center">   IT Student | Technology Enthusiast | Creative Thinker </h3>
 <p align="center">   <a href="https://github.com/kenzou996">     <img src="https://img.shields.io/badge/GitHub-kenzou996-22C55E?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
 
-### Hello 👋
+ About Me
 
-I'm **[Your Name]**, a **[Your Role, e.g. Web Developer]** from **[Your Location]**.  
-I enjoy building clean, practical applications, learning new technologies, and creating things that people find genuinely useful.
+Hi there! I'm Kenzou, an IT student passionate about technology, creativity, and continuous learning.
 
-I'm passionate about:
-- **Web Development & Programming**
-- **UI / UX & Creative Tools**
-- **Problem Solving & Automation**
+I enjoy exploring new ideas, discovering how things work, and developing projects that allow me to express both my technical and creative sides.
+
+🎵 Passionate about music.
+
+🎨 Enjoy exploring creative ideas and visual design.
+
+🌱 Always learning and improving.
 
 ---
 
