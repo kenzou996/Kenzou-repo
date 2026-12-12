@@ -7,9 +7,7 @@
 
  About Me
 
-Hi there! I'm Kenzou, an IT student passionate about technology, creativity, and continuous learning.
-
-I enjoy exploring new ideas, discovering how things work, and developing projects that allow me to express both my technical and creative sides.
+I'm a first-year Information Technology student at National University–Clark, eager to explore new experiences and learn new things. I'm always willing to step out of my comfort zone, try something new, and broaden my knowledge while continuously developing my skills and discovering new opportunities.
 
 🎵 Passionate about music.
 
