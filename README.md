@@ -1,4 +1,4 @@
-<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B12,50:14532D,100:22C55E&height=180&section=header&text=Hi! Im Kenzou&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" /> </p>
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B12,50:14532D,100:22C55E&height=180&section=header&text=Kenzou&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" /> </p>
 
 <h3 align="center">   IT Student | Technology Enthusiast | Creative Thinker </h3>
 <p align="center">   <a href="https://github.com/kenzou996">     <img src="https://img.shields.io/badge/GitHub-kenzou996-22C55E?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
