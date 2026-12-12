@@ -43,13 +43,4 @@ I'm a first-year Information Technology student at National University–Clark, 
 
 </details>
 
-### Highlights & Notes ✨
-
-<details>
-<summary>Show Highlights</summary>
-
-- **Highlight One:** Add a milestone, project win, or favorite thing you built.
-- **Fun Fact:** Add a quick personal note or hobby.
-
-</details>
 
