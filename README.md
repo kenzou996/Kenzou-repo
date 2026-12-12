@@ -14,9 +14,9 @@ I'm passionate about:
 
 ---
 
-### Present Status
+### Things that I like
 
-- Building **[Current Project Name]** — [View Project](https://github.com/your-username/current-project)
+- Listening to music
 - Exploring new tools, frameworks, and side projects
 - Sharing my work and collaborating with others
 
