@@ -43,7 +43,7 @@
 
 | Activity | What It Does | File |
 | :--- | :--- | :---: |
-| ** Array ** | Java program using a `2x2x2` 3D array, nested loops, and a repeat option | [View PDF](https://drive.google.com/file/d/1B8S0mXorM9b0U5GArH2P8sZc5ENJNEE7/view?usp=drive_link) |
+| **Array** | Java program using a `2x2x2` 3D array, nested loops, and a repeat option | [View PDF](https://drive.google.com/file/d/1B8S0mXorM9b0U5GArH2P8sZc5ENJNEE7/view?usp=drive_link) |
 | **Grade Computation** | Java program that computes the average of 3 grades and shows Passed or Failed | [View PDF](https://drive.google.com/file/d/1xTgRhI7x5xS3b3HF8neYBWXlsBdEDNJ0/view?usp=drive_link) |
 | **Demo** | Java program using 1D arrays, `Scanner` input, a `3x3` grid, and grade averages | [View PDF](https://drive.google.com/file/d/1Hop2R_cc8IRzc_IiP2iJFBv4hY5D38Kj/view?usp=sharing) |
 
