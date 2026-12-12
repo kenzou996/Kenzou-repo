@@ -28,7 +28,7 @@
 
 - [3D Array Activity (PDF)](./ABRAHAM,%20KENZOU%20G._105_Array.pdf) : Java program using a 2x2x2 3D array, nested loops, and a repeat option
 - [Grade Computation Activity (PDF)](./ABRAHAM,%20KENZOU%20G._105_GradeComp.pdf) : Java program that computes the average of three grades and shows Passed or Failed remarks
-- [Array & Matrix Demo Activity (PDF)](./ABRAHAM,%20KENZOU%20G._105_Demo.pdf) : Java program working with 1D arrays, user input, a 3x3 grid, and grade averages
+- [Array & Matrix Demo Activity (PDF)](https://drive.google.com/file/d/1Hop2R_cc8IRzc_IiP2iJFBv4hY5D38Kj/view?usp=sharing) : Java program working with 1D arrays, user input, a 3x3 grid, and grade averages
   
 </details>
 
