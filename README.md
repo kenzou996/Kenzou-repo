@@ -33,13 +33,7 @@
         <li>🌿 Exploring everywhere with friends</li>
         <li>💻 Playing online games</li>
       </ul>
-      <h4>🛠️ Currently Learning</h4>
-      <ul>
-        <li>☕ Core Java (Arrays, Loops, Methods)</li>
-        <li>🧠 Logic & Problem Solving</li>
-      </ul>
-    </td>
-  </tr>
+     
 </table>
 
 ---
