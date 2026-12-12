@@ -23,7 +23,6 @@
         I'm a first-year Information Technology student 💻 at <b>National University–Clark</b> 🏫, eager to explore new experiences, learn new things 💡, and build a strong foundation in tech. I'm always willing to step out of my comfort zone, try unfamiliar tools and ideas, and grow my skills one project at a time 🌱.
       </p>
       <p>
-        I'm always willing to step out of my comfort zone, try unfamiliar tools and ideas, and grow my skills one project at a time 🌱.
       </p>
     </td>
     <td width="40%" valign="top">
