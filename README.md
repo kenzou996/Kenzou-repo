@@ -26,11 +26,10 @@
 <details>
 <summary>Show Works</summary>
 
-- **[Work Title One](https://github.com/your-username/work-one)** — Short description of what this project does.
-- **[Work Title Two](https://github.com/your-username/work-two)** — Short description of what this project does.
-- **[Work Title Three](https://github.com/your-username/work-three)** — Short description of what this project does.
-- **[Work Title Four](https://github.com/your-username/work-four)** — Short description of what this project does.
-
+- [3D Array Activity (PDF)](./ABRAHAM,%20KENZOU%20G._105_Array.pdf) : Java program using a 2x2x2 3D array, nested loops, and a repeat option
+- [Grade Computation Activity (PDF)](./ABRAHAM,%20KENZOU%20G._105_GradeComp.pdf) : Java program that computes the average of three grades and shows Passed or Failed remarks
+- [Array & Matrix Demo Activity (PDF)](./ABRAHAM,%20KENZOU%20G._105_Demo.pdf) : Java program working with 1D arrays, user input, a 3x3 grid, and grade averages
+  
 </details>
 
 
