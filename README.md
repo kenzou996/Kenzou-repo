@@ -1,57 +1,74 @@
-<div align="center">
-  <img src="./banner.png" alt="Profile Banner" width="100%" />
-</div>
-
-<h2 align="center">Hi, I'm [Your Name] 👋</h2>
-<p align="center"><b>[Your Role, e.g. A Web Developer / Software Engineer]</b></p>
-
 <p align="center">
-  I'm a [short background, e.g. developer / student] passionate about building clean, useful projects and learning new technologies. I love turning ideas into practical tools and web experiences.
+  <img src="./banner.png" alt="Profile Banner" width="85%" />
 </p>
 
+<p align="center"><b>On a journey to build meaningful projects and grow every day...</b></p>
+
+### Hello 👋
+
+I'm **[Your Name]**, a **[Your Role, e.g. Web Developer]** from **[Your Location]**.  
+I enjoy building clean, practical applications, learning new technologies, and creating things that people find genuinely useful.
+
+I'm passionate about:
+- **Web Development & Programming**
+- **UI / UX & Creative Tools**
+- **Problem Solving & Automation**
+
+---
+
+### Present Status
+
+- Building **[Current Project Name]** — [View Project](https://github.com/your-username/current-project)
+- Exploring new tools, frameworks, and side projects
+- Sharing my work and collaborating with others
+
+> **Update:** Working on **[Featured Work Name]** — check it out [here](https://github.com/your-username/featured-work).
+
+---
+
+### GitHub Stats 📊
+
 <p align="center">
-  <a href="https://github.com/your-username">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github" alt="GitHub" />
-  </a>
-  <a href="https://your-portfolio-link.example">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Site-2563eb?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="mailto:you@example.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
 ---
 
-<h3 align="center">Technology Stack</h3>
+### Skills 🌱
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-</p>
+<details>
+<summary>Show Skills</summary>
 
----
+- **Languages:** HTML, CSS, JavaScript, Python
+- **Tools & Platforms:** Git, GitHub, VS Code
+- **Focus Areas:** Frontend Development, Responsive Design, Simple Automation
 
-### 🚀 My Works
+</details>
+
+### My Works 🔥
+
+<details>
+<summary>Show Works</summary>
 
 - **[Work Title One](https://github.com/your-username/work-one)** — Short description of what this project does.
 - **[Work Title Two](https://github.com/your-username/work-two)** — Short description of what this project does.
 - **[Work Title Three](https://github.com/your-username/work-three)** — Short description of what this project does.
 - **[Work Title Four](https://github.com/your-username/work-four)** — Short description of what this project does.
 
----
+</details>
 
-<h3 align="center">My GitHub Stats</h3>
+### Highlights & Notes ✨
+
+<details>
+<summary>Show Highlights</summary>
+
+- **Highlight One:** Add a milestone, project win, or favorite thing you built.
+- **Fun Fact:** Add a quick personal note or hobby.
+
+</details>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <a href="mailto:you@example.com">Get in touch</a>
 </p>
