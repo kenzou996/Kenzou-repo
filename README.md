@@ -18,9 +18,12 @@
 <table>
   <tr>
     <td width="60%" valign="top">
+      <td width="60%" valign="top">
       <h4>🎓 Who I Am</h4>
       <p>
         I'm a first-year Information Technology student 💻 at <b>National University–Clark</b> 🏫, eager to explore new experiences, learn new things 💡, and build a strong foundation in tech.
+      </p>
+      <p>
         I'm always willing to step out of my comfort zone, try unfamiliar tools and ideas, and grow my skills one project at a time 🌱.
       </p>
     </td>
