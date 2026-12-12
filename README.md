@@ -18,7 +18,6 @@
 <table>
   <tr>
     <td width="60%" valign="top">
-      <td width="60%" valign="top">
       <h4>🎓 Who I Am</h4>
       <p>
         I'm a first-year Information Technology student 💻 at <b>National University–Clark</b> 🏫, eager to explore new experiences, learn new things 💡, and build a strong foundation in tech.
@@ -34,7 +33,13 @@
         <li>🌿 Exploring everywhere with friends</li>
         <li>💻 Playing online games</li>
       </ul>
-     
+      <h4>🛠️ Currently Learning</h4>
+      <ul>
+        <li>☕ Core Java (Arrays, Loops, Methods)</li>
+        <li>🧠 Logic & Problem Solving</li>
+      </ul>
+    </td>
+  </tr>
 </table>
 
 ---
