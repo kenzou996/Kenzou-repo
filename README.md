@@ -7,7 +7,7 @@
 
  About Me
 
-I'm a first-year Information Technology student at National University–Clark, eager to explore new experiences, learn new things, and build a strong foundation in tech. I'm always willing to step out of my comfort zone, try unfamiliar tools and ideas, and broaden my knowledge across different areas of development. Along the way, I'm focused on continuously developing my skills, sharing the projects I create, and discovering new opportunities to learn and grow.
+🎓 I'm a first-year Information Technology student at National University–Clark 🏫, eager to explore new experiences, learn new things 🧠, and build a strong foundation in tech. I'm always willing to step out of my comfort zone, try unfamiliar tools and ideas, and broaden my knowledge across different areas of development. Along the way, I'm focused on continuously developing my skills, sharing the projects I create, and discovering new opportunities to learn and grow.
 
 ---
 
