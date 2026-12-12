@@ -7,21 +7,21 @@
 
  About Me
 
-I'm a first-year Information Technology student at National University–Clark, eager to explore new experiences and learn new things. I'm always willing to step out of my comfort zone, try something new, and broaden my knowledge while continuously developing my skills and discovering new opportunities.
+I'm a first-year Information Technology student at National University–Clark with a strong curiosity for exploring new experiences and picking up new skills. I enjoy stepping out of my comfort zone, taking on fresh challenges, and broadening my knowledge as I work on hands-on projects.
 
-🎵 Passionate about music.
+Learning & Growth: Building core IT and programming skills while exploring new tools and technologies
 
-🎨 Enjoy exploring creative ideas and visual design.
+Mindset: Curious, adaptable, and always open to trying something new
 
-🌱 Always learning and improving.
+Looking Ahead: Excited to keep creating projects, collaborating, and discovering new opportunities
 
 ---
 
 ### Things that I like
 
-- Listening to music
-- Exploring new tools, frameworks, and side projects
-- Sharing my work and collaborating with others
+- 🎵 Listening to music
+- 🍃 Exploring everywhere with friends
+- 💻 Playing online games
 
 ---
 
