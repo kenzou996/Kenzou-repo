@@ -1,3 +1,4 @@
+<p align="center">   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:071B12,50:14532D,100:22C55E&height=180&section=header&text=Hi!ImKENZOU&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35" width="100%" /> </p>
 
 <h3 align="center">   IT Student | Technology Enthusiast | Creative Thinker </h3>
 <p align="center">   <a href="https://github.com/kenzou996">     <img src="https://img.shields.io/badge/GitHub-kenzou996-22C55E?style=for-the-badge&logo=github&logoColor=white" />   </a> </p>
@@ -21,8 +22,6 @@ I enjoy exploring new ideas, discovering how things work, and developing project
 - Listening to music
 - Exploring new tools, frameworks, and side projects
 - Sharing my work and collaborating with others
-
-> **Update:** Working on **[Featured Work Name]** — check it out [here](https://github.com/your-username/featured-work).
 
 ---
 
@@ -60,6 +59,3 @@ I enjoy exploring new ideas, discovering how things work, and developing project
 
 </details>
 
-<p align="center">
-  <a href="mailto:you@example.com">Get in touch</a>
-</p>
