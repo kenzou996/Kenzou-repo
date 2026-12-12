@@ -1,5 +1,5 @@
 
-<p align="center"><b>On a journey to build meaningful projects and grow every day...</b></p>
+<h3 align="center">   IT Student | Technology Enthusiast | Creative Thinker </h3>
 
 ### Hello 👋
 
