@@ -26,7 +26,7 @@
       </p>
     </td>
     <td width="40%" valign="top">
-      <h4>✨ Things That I Like</h4>
+      <h4> Things That I Like</h4>
       <ul>
         <li>🎵 Listening to music</li>
         <li>🌿 Exploring everywhere with friends</li>
