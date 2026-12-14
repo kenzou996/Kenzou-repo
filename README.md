@@ -36,14 +36,14 @@
 </table>
 
 ---
-
+Labtask1/ITE105_ABRAHAM_KENZOU._2DArray.pdf
 ### 🔥 My Works
 
 | Activity | What It Does | File |
 | :--- | :--- | :---: |
-| **Array** | Java program using a `2x2x2` 3D array, nested loops, and a repeat option | [View PDF](Labtask1/ABRAHAM,%20KENZOU%20G._105_Array.pdf) |
-| **Grade Computation** | Java program that computes the average of 3 grades and shows Passed or Failed | [View PDF](https://drive.google.com/file/d/1xTgRhI7x5xS3b3HF8neYBWXlsBdEDNJ0/view?usp=drive_link) |
-| **Demo** | Java program using 1D arrays, `Scanner` input, a `3x3` grid, and grade averages | [View PDF](https://drive.google.com/file/d/1Hop2R_cc8IRzc_IiP2iJFBv4hY5D38Kj/view?usp=sharing) |
+| **Java Methods (Grade Computation)** | Asks for student info and 3 grades, then calculates the average, remarks, and letter grade | [View PDF](Labtask1/ITE105_ABRAHAM_KENZOU_JAVAMETHOD.pdf) |
+| **2D Array (`3x3` Grid)** | Collects 9 numbers into a `3x3` grid and shows row, column, and diagonal sums with a repeat option | [View PDF](Labtask1/ITE105_ABRAHAM_KENZOU._2DArray.pdf) |
+| **3D Array (Grade Report)** | Stores grades across 2 sections, 3 students, and 3 subjects (`Java`, `Database`, `Networking`) and prints averages | [View PDF](Labtask1/ITE105_ABRAHAM_KENZOU_3DArray.pdf) |
 
 ---
 
