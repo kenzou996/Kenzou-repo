@@ -40,9 +40,9 @@
 
 | Activity | What It Does | File |
 | :--- | :--- | :---: |
-| **Java Methods (Grade Computation)** | Asks for student info and 3 grades, then calculates the average, remarks, and letter grade | [View PDF](Labtask1/ITE105_ABRAHAM_KENZOU_JAVAMETHOD.pdf) |
-| **2D Array (`3x3` Grid)** | Collects 9 numbers into a `3x3` grid and shows row, column, and diagonal sums with a repeat option | [View PDF](Lab%20Task%202/ITE105_ABRAHAM_KENZOU._2DArray.pdf) |
-| **3D Array (Grade Report)** | Stores grades across 2 sections, 3 students, and 3 subjects (`Java`, `Database`, `Networking`) and prints averages | [View PDF](Lab%20Task%203/ITE105_ABRAHAM_KENZOU_3DArray.pdf) |
+| **Java Methods (Grade Computation)** | Asks for student info and 3 grades, then calculates the average, remarks, and letter grade | [View PDF](Lab%20Task%203/ITE105_ABRAHAM_KENZOU_JAVAMETHOD.pdf) |
+| **2D Array (`3x3` Grid)** | Collects 9 numbers into a `3x3` grid and shows row, column, and diagonal sums with a repeat option | [View PDF](Labtask1/ITE105_ABRAHAM_KENZOU._2DArray.pdf) |
+| **3D Array (Grade Report)** | Stores grades across 2 sections, 3 students, and 3 subjects (`Java`, `Database`, `Networking`) and prints averages | [View PDF](Lab%20Task%202/ITE105_ABRAHAM_KENZOU_3DArray.pdf) |
 ---
 
 <!-- Footer Wave -->
