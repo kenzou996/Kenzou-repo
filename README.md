@@ -39,8 +39,6 @@
 
 ### 🔥 My Works
 
-> 💡 *Tip: Middle-click or right-click any PDF link to open it in a new browser tab.*
-
 | Activity | What It Does | File |
 | :--- | :--- | :---: |
 | **Array** | Java program using a `2x2x2` 3D array, nested loops, and a repeat option | [View PDF](Labtask1/ABRAHAM,%20KENZOU%20G._105_Array.pdf) |
